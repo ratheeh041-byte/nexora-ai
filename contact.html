@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Nexora AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">NEXORA<span> AI</span></a>
+
+        <button class="menu-toggle" id="menuToggle">☰</button>
+
+
+        <nav id="mainNav">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="products.html">Products</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+    </header>
+
+    <main class="section">
+        <div class="section-heading">
+            <p class="eyebrow">GET IN TOUCH</p>
+            <h1>Let's Build Something <span>Intelligent.</span></h1>
+            <p>Have an idea or business challenge? Tell us about it.</p>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+            <label for="name">Your name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label for="email">Email address</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+
+            <label for="subject">What do you need?</label>
+            <select id="subject" required>
+                <option value="">Select a service</option>
+                <option>AI Automation</option>
+                <option>Custom AI Software</option>
+                <option>SaaS Development</option>
+                <option>Other</option>
+            </select>
+
+            <label for="message">Your message</label>
+            <textarea id="message" rows="5" placeholder="Tell us about your idea..." required></textarea>
+
+            <button type="submit" class="btn-primary">Send Enquiry</button>
+            <p id="formMessage"></p>
+        </form>
+    </main>
+
+    <footer class="footer">
+        <p>© <span id="year"></span> Nexora AI. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
