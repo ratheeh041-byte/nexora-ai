@@ -6,13 +6,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact | Nexora AI</title>
+    <meta name="description"
+    content="Contact Nexora AI to discuss AI automation, custom software development, SaaS products and business technology ideas.">
+
+    <meta name="author" content="Nexora AI">
+    <meta name="theme-color" content="#080d1b">
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <header class="navbar">
-        <a href="index.html" class="logo">NEXORA<span> AI</span></a>
+        <a href="index.html" class="logo">
+            <img src="logo.svg" alt="Nexora AI" class="brand-logo">
+        </a>
 
         <button class="menu-toggle" id="menuToggle">☰</button>
 
@@ -34,7 +41,8 @@
             <p>Have an idea or business challenge? Tell us about it.</p>
         </div>
 
-        <form class="contact-form" name="contact" id="contactForm" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <form class="contact-form" name="contact" id="contactForm" method="POST" data-netlify="true"
+            netlify-honeypot="bot-field">
             <input type="hidden" name="form-name" value="contact">
 
             <p hidden>
@@ -57,8 +65,7 @@
             </select>
 
             <label for="message">Your message</label>
-            <textarea id="message" name="message" rows="5" 
-            placeholder="Tell us about your idea..." required></textarea>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us about your idea..." required></textarea>
 
             <button type="submit" class="primary-button">Send Enquiry</button>
             <p id="formMessage"></p>

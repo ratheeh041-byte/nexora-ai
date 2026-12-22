@@ -1,0 +1,29 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 80">
+  <defs>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M8 65 L22 15 L53 54 L68 15"
+        fill="none"
+        stroke="url(#cyan)"
+        stroke-width="10"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <text x="88" y="48"
+        font-family="Arial, sans-serif"
+        font-size="29"
+        font-weight="700"
+        fill="#ffffff">NEXORA</text>
+
+  <text x="88" y="68"
+        font-family="Arial, sans-serif"
+        font-size="15"
+        font-weight="700"
+        letter-spacing="2"
+        fill="#22d3ee">ARTIFICIAL INTELLIGENCE</text>
+</svg>

@@ -636,3 +636,8 @@ footer p {
 #formMessage {
     color: #a5f3fc;
 }
+.brand-logo {
+  width: 190px;
+  height: auto;
+  display: block;
+}
