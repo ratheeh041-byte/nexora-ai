@@ -33,15 +33,21 @@
             <p>Have an idea or business challenge? Tell us about it.</p>
         </div>
 
-        <form class="contact-form" id="contactForm">
+        <form class="contact-form" name="contact" id="contactForm" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+            <input type="hidden" name="form-name" value="contact">
+
+            <p hidden>
+                <label>Don't fill this out:
+                    <input name="bot-field">
+                </label>
+            </p>
             <label for="name">Your name</label>
-            <input type="text" id="name" placeholder="Enter your name" required>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+            <label for="email">Your email</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
 
-            <label for="email">Email address</label>
-            <input type="email" id="email" placeholder="Enter your email" required>
-
-            <label for="subject">What do you need?</label>
-            <select id="subject" required>
+            <label for="subject">Service</label>
+            <select id="subject" name="subject" required>
                 <option value="">Select a service</option>
                 <option>AI Automation</option>
                 <option>Custom AI Software</option>
@@ -50,15 +56,16 @@
             </select>
 
             <label for="message">Your message</label>
-            <textarea id="message" rows="5" placeholder="Tell us about your idea..." required></textarea>
+            <textarea id="message" name="message" rows="5" 
+            placeholder="Tell us about your idea..." required></textarea>
 
-            <button type="submit" class="btn-primary">Send Enquiry</button>
+            <button type="submit" class="primary-button">Send Enquiry</button>
             <p id="formMessage"></p>
         </form>
     </main>
 
     <footer class="footer">
-        <p>© <span id="year"></span> Nexora AI. All rights reserved.</p>
+        <p>@ <span id="year"></span> Nexora AI. All rights reserved.</p>
     </footer>
 
     <script src="script.js"></script>

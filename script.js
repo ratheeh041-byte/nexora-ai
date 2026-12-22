@@ -52,15 +52,24 @@ revealElements.forEach(element => observer.observe(element));
 console.log("Nexora AI website initialized!");
 
 
-const contactForm = document.getElementById("contactForm");
-
 if (contactForm) {
     contactForm.addEventListener("submit", function (event) {
         event.preventDefault();
 
-        document.getElementById("formMessage").textContent =
-            "Thanks! The form design works. Message delivery will be connected later.";
+        const formData = new FormData(contactForm);
 
-        contactForm.reset();
+        fetch("/", {
+            method: "POST",
+            headers: { "Content-Type": "application/x-www-form-urlencoded" },
+            body: new URLSearchParams(formData).toString(),
+        })
+            .then(() => {
+                document.getElementById("formMessage").textContent = "Thank you! Your enquiry has been sent.";
+                contactForm.reset();
+            })
+            .catch(() => {
+                document.getElementById("formMessage").textContent = "Oops! Something went wrong. Please try again.";
+            });
+
     });
 }
