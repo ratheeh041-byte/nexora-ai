@@ -52,24 +52,34 @@ revealElements.forEach(element => observer.observe(element));
 console.log("Nexora AI website initialized!");
 
 
+
 if (contactForm) {
-    contactForm.addEventListener("submit", function (event) {
+    contactForm.addEventListener("submit", async function (event) {
         event.preventDefault();
 
+        const formMessage = document.getElementById("formMessage");
         const formData = new FormData(contactForm);
 
-        fetch("/", {
-            method: "POST",
-            headers: { "Content-Type": "application/x-www-form-urlencoded" },
-            body: new URLSearchParams(formData).toString(),
-        })
-            .then(() => {
-                document.getElementById("formMessage").textContent = "Thank you! Your enquiry has been sent.";
-                contactForm.reset();
-            })
-            .catch(() => {
-                document.getElementById("formMessage").textContent = "Oops! Something went wrong. Please try again.";
+        formMessage.textContent = "Sending your enquiry...";
+
+        try {
+            const response = await fetch("https://formspree.io/f/xljnonln", {
+                method: "POST",
+                body: formData,
+                headers: {
+                    "Accept": "application/json"
+                }
             });
 
+            if (response.ok) {
+                formMessage.textContent = "Thank you! Your enquiry has been sent.";
+                contactForm.reset();
+            } else {
+                formMessage.textContent = "Unable to send. Please try again.";
+            }
+        } catch (error) {
+            formMessage.textContent = "Connection error. Please try again.";
+        }
     });
 }
+
