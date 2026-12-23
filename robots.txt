@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://ratheeh041-byte.github.io/nexora-ai/sitemap.xml
